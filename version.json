@@ -1,6 +1,6 @@
 {
-  "versionCode": 300,
-  "versionName": "3.0.0",
-  "note": "1. 「系统版本」那一行点一下就是检查更新，有新版本会在行里标出来\n2. 打开 App 自动检查新版本，点「以后再说」后 12 小时内不再打扰\n3. 关于页版本号同步显示当前版本",
-  "url": "https://gh-proxy.com/https://github.com/weiaijin/lishou-releases/releases/download/v300/app-release.apk"
+  "versionCode": 302,
+  "versionName": "3.0.2",
+  "note": "1. 更新改为应用内下载 + 系统安装，不再跳浏览器\n2. 下载进度弹窗可点「后台下载」收起，后台继续，不挡着用历搜\n3. 下完回到历搜会提示「更新包已下载 → 立即安装」",
+  "url": "https://gh-proxy.com/https://github.com/weiaijin/lishou-releases/releases/download/v302/app-release.apk"
 }
