@@ -1,6 +1,6 @@
 {
-  "versionCode": 303,
-  "versionName": "3.0.3",
-  "note": "1. 更新改为应用内下载 + 系统安装，不再跳浏览器\n2. 下载进度弹窗可点「后台下载」收起，后台继续，不挡着用历搜\n3. 下完回到历搜会提示「更新包已下载 → 立即安装」",
-  "url": "https://gh-proxy.com/https://github.com/weiaijin/lishou-releases/releases/download/v303/app-release.apk"
+  "versionName": "3.0.4",
+  "versionCode": 304,
+  "url": "https://gh-proxy.com/https://github.com/weiaijin/lishou-releases/releases/download/v304/app-release.apk",
+  "note": "1. 桌面卡片节气、资料页生肖与标题同步为中国佤文\n2. 语言设置改为分段切换，入口置顶\n3. 切换语言后桌面卡片立即刷新"
 }
